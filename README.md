@@ -4,6 +4,7 @@
 
 - 19 years old
 - CS@TUM
+- SWE@CodingForChange
 
 ## Projects
 
